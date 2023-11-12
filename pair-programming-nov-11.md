@@ -15,7 +15,7 @@ frontend |  Strapi
 :-------:|:---------:
 ![image](https://github.com/Transites/monorepo/assets/41664930/fd2510d9-9a80-4dc0-9543-cd1ee40f486b)  |  ![image](https://github.com/Transites/monorepo/assets/41664930/a91a40cd-a4ba-42f9-8dfe-61587cbf799a)
 
-Dados do strapi só pra testar o frontend [export_20231112050825.tar.gz](https://github.com/Transites/monorepo/files/13327542/export_20231112050825.tar.gz)
+Dados do strapi só pra testar o frontend (usei o strapi local) [export_20231112050825.tar.gz](https://github.com/Transites/monorepo/files/13327542/export_20231112050825.tar.gz)
  
 docs para [exportar](https://docs.strapi.io/dev-docs/data-management/export) os dados e gerar o arquivo acima (`npm run strapi export -- --no-encrypt`)
 
