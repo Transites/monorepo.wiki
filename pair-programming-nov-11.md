@@ -9,6 +9,8 @@ WIP Consumir API do Strapi para os Verbetes [#40](../issues/40)
 
 (e a gente conferiu que o strapi no heroku estava mesmo resetando os dados, acho que o murilo vai resolver depois)
 
+fiz isto aqui depois da reunião, está no branch 'article-with-strapi'
+
 frontend |  Strapi
 :-------:|:---------:
 ![image](https://github.com/Transites/monorepo/assets/41664930/fd2510d9-9a80-4dc0-9543-cd1ee40f486b)  |  ![image](https://github.com/Transites/monorepo/assets/41664930/a91a40cd-a4ba-42f9-8dfe-61587cbf799a)
