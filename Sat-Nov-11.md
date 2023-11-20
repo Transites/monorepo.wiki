@@ -1,7 +1,4 @@
-16:00-17:40
-
-* Murilo
-* Enzo
+# Murilo, Enzo (16h-18h +2h)
 
 revisão e merge do PR [!38](../pull/38)
 
