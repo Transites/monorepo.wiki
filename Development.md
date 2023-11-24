@@ -12,12 +12,6 @@ docker compose build
 docker compose up -d
 ```
 
-To access the shell, run:
-
-```
-docker compose exec -ti frontend /bin/bash
-```
-
 ## Running commands inside the docker container
 
 If the 'frontend' service is already running (ex.: you used `docker compose up -d`), then just use the existing container to run your command
@@ -32,7 +26,12 @@ Otherwise, if it's NOT running, you'll have to create a new container, run your 
 docker compose run --rm frontend COMMAND
 ```
 
-> It's preferable to run `docker compose up -d` and then use `docker compose exec frontend COMMAND` instead of `docker compose run`
+Or just access the shell and run your command inside it
+
+```
+docker compose exec -ti frontend /bin/bash
+$ COMMAND
+```
 
 # Node
 
@@ -96,6 +95,6 @@ Since `docker compose build` does't show the logs, best I can do at the moment i
 
 ```
 docker compose exec -ti frontend /bin/bash
-# rm -rf node_modules/*
-# npm install --loglevel verbose
+$ rm -rf node_modules/*
+$ npm install --loglevel verbose
 ```
