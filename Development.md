@@ -12,13 +12,13 @@ docker compose build
 docker compose up -d
 ```
 
+To access the shell, run:
+
+```
+docker compose exec -ti frontend /bin/bash
+```
+
 ## Running commands inside the docker container
-
-if the 'frontend' service is NOT running, you'll have to create a new container, run your command, and then remove it after its done (--rm)
-
-```
-docker compose run --rm frontend COMMAND
-```
 
 If the 'frontend' service is already running (ex.: you used `docker compose up -d`), then just use the existing container to run your command
 
@@ -26,9 +26,19 @@ If the 'frontend' service is already running (ex.: you used `docker compose up -
 docker compose exec frontend COMMAND
 ```
 
+Otherwise, if it's NOT running, you'll have to create a new container, run your command, and then remove it after its done (--rm)
+
+```
+docker compose run --rm frontend COMMAND
+```
+
+> It's preferable to run `docker compose up -d` and then use `docker compose exec frontend COMMAND` instead of `docker compose run`
+
 # Node
 
 > the following sections assume the 'frontend' service is already running. If you get any errors, refer to [Docker](#Docker)
+
+> You could also just access the shell and run each command as you normally would on a regular node project.
 
 ## Install dependencies from package.json
 
@@ -79,3 +89,13 @@ docker compose exec frontend npm run SCRIPT
 
 > [!NOTE]
 > if the script uses the network, you may need to expose the port number on docker-compose.yaml
+
+## Debug `npm install`
+
+Since `docker compose build` does't show the logs, best I can do at the moment is go inside the container and manually run `npm install`
+
+```
+docker compose exec -ti frontend /bin/bash
+# rm -rf node_modules/*
+# npm install --loglevel verbose
+```
