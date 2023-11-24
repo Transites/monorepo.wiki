@@ -1,8 +1,3 @@
-# Table of contents
-
-* [Docker](#Docker)
-* [Node](#Node)
-
 # Docker
 
 ## Build
