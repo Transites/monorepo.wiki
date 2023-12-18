@@ -24,9 +24,9 @@ Abra o navegador e acesse http://localhost:8080/ para visualizar o aplicativo.
 # Design
 O design foram feitos com a ferramenta Canva e podem ser encontrados nos links abaixo:
 
-Página inicial: [aqui](https://www.canva.com/design/DAFu032AVEY/0oRwX6T0hNGyayHqqdI-NA/edit?utm_content=DAFu032AVEY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Página inicial](https://www.canva.com/design/DAFu032AVEY/0oRwX6T0hNGyayHqqdI-NA/edit?utm_content=DAFu032AVEY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-Página verbete pessoa: [aqui](https://www.canva.com/design/DAFySQo_iGU/3Q585ApwtXeGiV0yKTM5vA/edit?utm_content=DAFySQo_iGU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Página verbete pessoa](https://www.canva.com/design/DAFySQo_iGU/3Q585ApwtXeGiV0yKTM5vA/edit?utm_content=DAFySQo_iGU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 Os designs são editáveis por qualquer pessoa com acesso ao link.
 
