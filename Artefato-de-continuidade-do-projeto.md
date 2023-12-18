@@ -33,5 +33,8 @@ Os designs são editáveis por qualquer pessoa com acesso ao link.
 # Verbetes
 Os verbetes feitos durante o desenvolvimento podem ser encontrados [aqui](https://drive.google.com/file/d/1HrR2t-sGhS7bHMlnLcZM-patTx7WiUwR/view?usp=sharing).
 
+# Pendências
+Nesse projeto, é possível ver tarefas futuras na seção Issues do GitHub, bem como os PRs em aberto na seção de Pull Requests.
+
 # Contato
 Para questões relacionadas ao projeto, entre em contato com a equipe de desenvolvimento em luisa_menezes@usp.br ou marisamidori@usp.br.
