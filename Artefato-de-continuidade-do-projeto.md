@@ -31,4 +31,4 @@ Página verbete pessoa: [aqui](https://www.canva.com/design/DAFySQo_iGU/3Q585Apw
 Os designs são editáveis por qualquer pessoa com acesso ao link.
 
 # Verbetes
-Os verbetes feitos durante o desenvolvimento podem ser encontrados aqui:
+Os verbetes feitos durante o desenvolvimento podem ser encontrados [aqui](https://drive.google.com/file/d/1HrR2t-sGhS7bHMlnLcZM-patTx7WiUwR/view?usp=sharing).
