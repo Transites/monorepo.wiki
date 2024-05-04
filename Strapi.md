@@ -1,25 +1,11 @@
 # Minimum configuration for local usage
 
-## SQLite
+## environment variables
 
-Create local database file
-
-```
-mkdir .tmp
-> .tmp/data.db
-```
-Modify or create your .env
+Just copy `.env.sample`
 
 ```sh
-HOST=0.0.0.0
-PORT=1337
-APP_KEYS="toBeModified1,toBeModified2"
-API_TOKEN_SALT=tobemodified
-ADMIN_JWT_SECRET=tobemodified
-TRANSFER_TOKEN_SALT=tobemodified
-JWT_SECRET=tobemodified
-DATABASE_CLIENT=sqlite
-DATABASE_FILENAME=.tmp/data.db
+cp ./backend/.env.sample ./backend/.env
 ```
 
 After that you'll be able to access `localhost:1337/admin`, which will prompt you to create an account (locally).
